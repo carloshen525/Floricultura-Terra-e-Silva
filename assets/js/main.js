@@ -199,7 +199,7 @@
       3: [480, 1140],
       4: [480, 1140],
       5: [480, 1140],
-      6: [480, 900]
+      6: [480, 1080]
     };
     var dayNames = ["domingo", "segunda", "terça", "quarta", "quinta", "sexta", "sábado"];
     var dayMap = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
